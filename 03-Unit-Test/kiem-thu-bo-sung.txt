@@ -1,0 +1,17 @@
+✔ RACE01 - hai khách đồng thời đặt một xe cùng lịch qua hai kết nối SQLite (647.298112ms)
+ℹ 2 báo giá HTTP 200 · 2 yêu cầu tại rào đồng bộ · HTTP 201 và 400 · 1 phiếu, 1 dòng xe, 1 bản ghi cọc.
+✔ DOC01 - chữ ký theo vai trò, chặn ký đè và giữ nguyên nội dung sau ký (205.906358ms)
+✔ DOC02 - từ chối chữ ký rỗng, tọa độ sai và phiên bản cũ (188.509245ms)
+✔ DOC03 - HTTP giới hạn người xem, ký và tải tài liệu (807.475498ms)
+✔ DOC04 - hợp đồng và biên bản 100 xe nhiều trang (1077.764818ms)
+✔ BB01 - trễ hai ngày và hư hỏng, giữ nguyên giá thuê đã chốt (197.794545ms)
+✔ BB02 - lỗi biên bản hoàn tác cả phiếu và xe (183.002812ms)
+✔ BB03 - trả đúng hạn, không tính dấu xước cũ thành chi phí mới (181.778964ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3702.252301

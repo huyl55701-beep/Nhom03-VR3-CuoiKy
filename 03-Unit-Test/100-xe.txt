@@ -1,0 +1,18 @@
+Kiểm thử Chromium, 18/12/2026 · SQLite tạm · giao dịch giả lập
+120 tệp ảnh mở bằng trình duyệt khi chặn kết nối ngoài, chiều rộng nhỏ nhất 500 px.
+Chọn Siêu xe, chọn đủ 25 xe rồi bỏ chọn tất cả.
+Chọn Chỉ ô tô, Giá cao → thấp, chọn nhanh 100 trên 107 ô tô trống.
+Thử thêm xe thứ 101, số dòng vẫn là 100. Màn hình 390 × 844 không tràn ngang.
+10/03/2027 đến 13/03/2027, mã GIAM10. Phiếu có 100 dòng tạm tính.
+Đối soát cọc thử, giao xe và nhận lại. Excel có 100 biển khác nhau ở dòng 12–111.
+Tổng 2.159.190.000 đ, cọc 647.757.000 đ, còn 1.511.433.000 đ.
+
+Available 118
+Mobile dimensions [390, 390]
+OK 25 supercars, 107 cars, 100 selected
+OK: QR MoMo Lê Công Huy, PNG và WebP khớp bản gốc. Đã kiểm tra hiển thị, mở ảnh và tải PNG. Không chuyển tiền.
+OK Xác nhận đã nhận cọc
+OK Giao xe
+OK Xác nhận đã trả xe
+XLSX [('Xe', 'Biển số', 'Số ngày', 'Đơn giá (đ)', 'Thành tiền (đ)'), ('Toyota Innova', '43A-111.22', 3, 1000000, 3000000)] [('Koenigsegg Jesko', '43A-921.20', 3, 46000000, 138000000), (None, None, None, None, None), ('Tổng tiền', 2159190000, None, None, None), ('Đã nhận cọc', 647757000, None, None, None), ('Còn lại theo phiếu', 1511433000, None, None, None)]
+Browser 131.0.6778.0

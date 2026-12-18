@@ -1,0 +1,10 @@
+POST /login 200 {'role': 'customer'}
+POST /login 200 {'role': 'staff'}
+POST /quote 200 {'SoNgay': 3, 'TrangThai': 'Chờ duyệt', 'TienCoc': 826200, 'TongTien': 2754000}
+POST /orders 201 {'SoNgay': 3, 'TrangThai': 'Chờ duyệt', 'TienCoc': 826200, 'TongTien': 2754000, 'MaPDX': 1}
+POST /orders 400 {'error': 'Xe 92A-301.12 đã được đặt trong khoảng thời gian này. Vui lòng chọn xe hoặc ngày khác.'}
+POST /orders/1/payment 200 {'MaPDX': 1, 'State': 'reported'}
+POST /orders/1/payment 200 {'MaPDX': 1, 'State': 'paid'}
+GET /orders/1/invoice 200 2754000 826200 1927800
+PATCH /orders/1/status 200 {'MaPDX': 1, 'TienCoc': 826200, 'TongTien': 2754000, 'TrangThai': 'Đang thuê'}
+PATCH /orders/1/status 200 {'MaPDX': 1, 'TienCoc': 826200, 'TongTien': 2754000, 'TrangThai': 'Hoàn thành'}

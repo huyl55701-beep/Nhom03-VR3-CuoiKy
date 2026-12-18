@@ -1,0 +1,30 @@
+> vr3-nhom03@1.5.0 test
+> jest --runInBand --verbose
+
+PASS tests/booking.test.js
+  ✓ UT01 - Đặt xe hợp lệ (4 ms)
+  ✓ UT02 - Nhận và trả cùng ngày
+  ✓ UT03 - Ngày trả trước ngày nhận (7 ms)
+  ✓ UT04 - Ngày sai định dạng (1 ms)
+  ✓ UT05 - Ngày không tồn tại (1 ms)
+  ✓ UT06 - Thiếu địa điểm
+  ✓ UT07 - Khách hàng không tồn tại (1 ms)
+  ✓ UT08 - Xe không tồn tại (1 ms)
+  ✓ UT09 - Xe bảo trì
+  ✓ UT10 - Trùng lịch Chờ duyệt (1 ms)
+  ✓ UT11 - Trùng lịch Đã duyệt (1 ms)
+  ✓ UT12 - Trùng lịch Đang thuê
+  ✓ UT13 - Bỏ qua phiếu Đã hủy (1 ms)
+  ✓ UT14 - Bỏ qua phiếu Hoàn thành
+  ✓ UT15 - Lịch không giao nhau (1 ms)
+  ✓ UT16 - Trùng ngày biên
+  ✓ UT17 - Lỗi khi lưu phiếu (1 ms)
+  ✓ UT18 - Dữ liệu linh hoạt, mã phiếu 37
+  ✓ UT19 - Dữ liệu linh hoạt, mã phiếu 101 (1 ms)
+  ✓ UT20 - Dữ liệu linh hoạt, mã phiếu 1000
+
+Test Suites: 1 passed, 1 total
+Tests:       20 passed, 20 total
+Snapshots:   0 total
+Time:        0.339 s
+Ran all test suites.

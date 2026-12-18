@@ -1,0 +1,25 @@
+{
+  "name": "vr3-nhom03",
+  "version": "1.5.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest --runInBand --verbose",
+    "coverage": "jest --runInBand --coverage",
+    "test:offline": "node --test tests/booking.node.test.js tests/service.node.test.js tests/api.node.test.js tests/v3.node.test.js tests/v4.node.test.js tests/photos.node.test.js tests/register.node.test.js tests/commerce.node.test.js tests/fleet.node.test.js tests/content.node.test.js tests/location.node.test.js tests/bulk.node.test.js tests/records.node.test.js"
+  },
+  "devDependencies": {
+    "jest": "29.7.0"
+  },
+  "jest": {
+    "testMatch": [
+      "**/tests/booking.test.js"
+    ],
+    "collectCoverageFrom": [
+      "src/booking.js"
+    ]
+  }
+}
