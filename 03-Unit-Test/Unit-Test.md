@@ -21,7 +21,7 @@ Bảng 3.1. Kết quả chạy thực tế
 | Bản đồ nhận và trả xe (MAP01–MAP05) | 5 | 5 | 0 |
 | Phiếu 100 xe và dữ liệu (BULK01–BULK05) | 5 | 5 | 0 |
 | Đồng thời, PDF và giao trả (RACE01, DOC01–04, BB01–03) | 8 | 8 | 0 |
-| **Tổng cộng** | **122** | **122** | **0** |
+| **Tổng cộng** | **130** | **130** | **0** |
 
 [Log Node](ket-qua-kiem-thu.txt) · [Log Jest](jest.txt) · [Báo cáo độ bao phủ](coverage.txt) · [Kết quả API](api.txt) · [Kết quả Chromium](trinh-duyet.txt)
 
@@ -214,6 +214,9 @@ Bảng 3.7. Kiểm thử hình ảnh, migration và nguồn dự phòng
 | US13–US21, quản trị | A01–A16, P01–P12, FLEET01 |
 | US22 và phục hồi tài khoản | R01–R08 |
 | Xác nhận cọc, hỗ trợ và nội dung công khai | C01–C02, CMS01–CMS04 |
+| US23, hợp đồng PDF | DOC01–DOC04, UI02 |
+| US24–US26, biên bản, hư hỏng và trả trễ | BB01–BB03, DOC03–DOC04, UI03 |
+| Đặt đồng thời và tọa độ nhận trả xe | RACE01, MAP01–MAP05 |
 
 ## 3.10. Chạy lại
 

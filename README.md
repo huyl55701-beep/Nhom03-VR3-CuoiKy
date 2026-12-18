@@ -13,7 +13,7 @@ Khách có thể đặt tối đa 100 xe trên một phiếu, dùng mã giảm g
 | 03. Unit Test | [Đặc tả và kết quả](03-Unit-Test/Unit-Test.md) · [Mã kiểm thử](02-Source-Code/tests/) · [Kết quả Node](03-Unit-Test/ket-qua-kiem-thu.txt) · [Kết quả Jest](03-Unit-Test/coverage.txt) |
 | 04. Release Notes | [Phân công, tỷ lệ đóng góp, cách chạy và kịch bản demo](04-Release-Notes/Release-Notes.md) |
 
-[Báo cáo tổng hợp 26 trang (.docx)](Nhom03_VR3_Xay_dung_mo_dun_thuong_mai_dien_tu.docx)
+[Báo cáo tổng hợp 37 trang (.docx)](Nhom03_VR3_Xay_dung_mo_dun_thuong_mai_dien_tu.docx)
 
 [4 sơ đồ UML và ma trận 26 yêu cầu](01-Requirement-Design/VR3_So_Do_Va_Ma_Tran.pdf) · [Mã kiểm thử theo yêu cầu](03-Unit-Test/Ma-tran-truy-vet.md) · [Kiểm tra giao diện](03-Unit-Test/Kiem-tra-giao-dien.md)
 

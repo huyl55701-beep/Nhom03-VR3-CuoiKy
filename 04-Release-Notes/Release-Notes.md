@@ -7,15 +7,15 @@ Giảng viên hướng dẫn TS. Vũ Thị Trà · Phiên bản 1.5.0 · 18/12/2
 ## 4.1. Thành viên và tỷ lệ đóng góp
 
 | TT | Họ và tên | MSSV | Công việc đảm nhận | Tỷ lệ |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Lê Công Huy | 3120224069 | Nhóm trưởng; đặt xe, tính tiền, chống trùng lịch, API và tổng hợp hồ sơ. | 20% |
-| 2 | Hoàng Gia Bảo | 3120224008 | Phân tích, thiết kế, UML, cơ sở dữ liệu và dữ liệu mẫu. | 20% |
-| 3 | Nguyễn Hữu Tài | 3120224126 | Quản trị, tài khoản, phân quyền, tình trạng xe và thống kê. | 20% |
-| 4 | Trần Hồ Trung Hậu | 3120224053 | Giao diện, tìm xe, bản đồ, nội dung và ảnh 120 xe. | 20% |
-| 5 | Phạm Hồng Phong | 3120224110 | Thanh toán, Excel, chat, hợp đồng và biên bản PDF. | 20% |
+| --- | --- | --- | --- | --- |
+| 1 | Lê Công Huy | 3120224069 | Nhóm trưởng, đặt xe, tính tiền, API, tổng hợp hồ sơ. | 20% |
+| 2 | Hoàng Gia Bảo | 3120224008 | Phân tích, thiết kế, UML, cơ sở dữ liệu. | 20% |
+| 3 | Phạm Hồng Phong | 3120224110 | Quản trị, tài khoản, phân quyền, thống kê. | 20% |
+| 4 | Trần Hồ Trung Hậu | 3120224053 | Giao diện, tìm xe, bản đồ, hình ảnh. | 20% |
+| 5 | Nguyễn Hữu Tài | 3120224126 | Thanh toán, Excel, chat, hợp đồng và biên bản PDF. | 20% |
 |  |  |  | Tổng cộng | 100% |
 
-Phân công dự kiến theo các gói bàn giao; nhóm xác nhận theo công việc thực tế.
+Tỷ lệ theo bảng phân công của nhóm. Các yêu cầu được mô tả trong [tài liệu yêu cầu và thiết kế](../01-Requirement-Design/Requirement-Design.md).
 
 ## 4.2. Chức năng bàn giao
 
