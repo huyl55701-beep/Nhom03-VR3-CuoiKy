@@ -1,0 +1,19 @@
+Kiểm tra tải bản đồ nền trên Chromium (trạng thái HTTP)
+img 12
+results [200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200] 12
+
+Kiểm tra chọn và đọc lại điểm hẹn trên SQLite tạm, dùng dữ liệu thử
+OK A 16.064450, 108.210014
+OK B 16.071600, 108.209200
+OK: QR MoMo Lê Công Huy, PNG và WebP khớp bản gốc. Đã kiểm tra hiển thị, mở ảnh và tải PNG. Không chuyển tiền.
+OK staff and customer
+OK Xác nhận đã nhận cọc
+OK Giao xe
+OK Xác nhận đã trả xe
+XLSX OK [('Tổng tiền', 2754000, None, None, None), ('Đã nhận cọc', 826200, None, None, None), ('Còn lại theo phiếu', 1927800, None, None, None)]
+OK admin
+Browser 131.0.6778.0
+
+Kiểm tra màn hình cảm ứng mô phỏng khi không tải được nền bản đồ
+16.070539, 108.212667
+OK mobile 390 x 844, offline, geolocation mock, tap, clear

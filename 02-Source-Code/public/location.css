@@ -1,0 +1,49 @@
+.vr-nhan { --pin: #066e65; }
+.vr-tra { --pin: #b1491b; }
+.vr-point { display:inline-grid; place-items:center; width:1.55em; height:1.55em; border-radius:50%; color:white; background:var(--pin); font-weight:800; line-height:1; flex:none; }
+.vr-head,.vr-bottom,.vr-coords { display:flex; align-items:center; justify-content:space-between; gap:.5rem; flex-wrap:wrap; }
+.vr-head label,.vr-head h2,.vr-pick,.vr-actions,.vr-saved { display:flex; align-items:center; gap:.44rem; }
+.vr-head label { font-size:.83rem; color:#304b53; font-weight:700; }
+.vr-pick,.vr-remove,.vr-close,.vr-landmark,.vr-gps,.vr-center { border:0; background:none; padding:0; font-weight:700; color:#05645e; font-size:.82rem; }
+.vr-pick { background:#e2f4ef; padding:.38rem .65rem; border-radius:8px; gap:.3rem; }
+.vr-pick:hover,.vr-landmark:hover,.vr-tools button:hover { background:#c6ece5; }
+.vr-coords { color:#45605f; font-size:.78rem; font-variant-numeric:tabular-nums; }
+.vr-remove,.vr-directions { color:#066e65; text-decoration:underline; text-underline-offset:3px; font-weight:650; }
+.vr-saved { flex-wrap:wrap; gap:.35rem .8rem; margin-top:.55rem; font-size:.81rem; }
+.route .v,.vr-place-name { overflow-wrap:anywhere; }
+body:has(dialog.vr-dialog[open]) { overflow:hidden; }
+dialog.modal.vr-dialog { width:min(780px, 100% - 1.5rem); max-width:none; max-height:94vh; max-height:94dvh; border-radius:20px; overscroll-behavior:contain; }
+.vr-panel { display:grid; grid-template-columns:minmax(0,1fr); padding:1.2rem; gap:.75rem; }
+.vr-panel h2 { font-size:1.22rem; letter-spacing:-.02em; }
+.vr-close { width:34px; height:34px; display:grid; place-items:center; font-size:1.1rem; background:#eff4f4; border-radius:50%; }
+.vr-help,.vr-message,.vr-warning,.vr-pos { font-size:.84rem; color:#475e66; }
+.vr-help { margin-top:-.42rem; }
+.vr-quick,.vr-warning { display:flex; flex-wrap:wrap; gap:.35rem; align-items:center; }
+.vr-landmark { padding:.3rem .65rem; border-radius:30px; border:1px solid #bcdbd4; font-weight:600; }
+.vr-stage { position:relative; isolation:isolate; border-radius:13px; overflow:hidden; }
+.vr-map { width:100%; height:clamp(244px,42vh,455px); background:#e6f0ed; font-family:inherit; z-index:0; }
+.vr-map img.leaflet-tile { max-width:none !important; max-height:none !important; }
+.vr-map .leaflet-control-attribution { font-size:11px; color:#263e43; background:#ffffffed; }
+.vr-map .leaflet-bar { border:1px solid #c4d5d4; border-radius:10px; overflow:hidden; box-shadow:0 2px 7px #1238311a; }
+.vr-marker { background:none; border:0; }
+.vr-marker span { display:grid; place-items:center; width:34px; height:34px; font-weight:800; font-size:16px; color:white; background:var(--pin); border-radius:50%; border:3px solid #fff; box-shadow:0 3px 8px #16333155; }
+.vr-marker:after { content:''; position:absolute; bottom:0; left:10px; border:7px solid transparent; border-top:11px solid var(--pin); border-bottom:0; }
+.vr-cross { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); pointer-events:none; width:16px; height:16px; display:grid; place-items:center; filter:drop-shadow(0 1px 1px white); }
+.vr-cross:before,.vr-cross:after { content:''; width:16px; height:2px; background:#243c42; position:absolute; }
+.vr-cross:after { transform:rotate(90deg); }
+.vr-tools { position:absolute; left:10px; bottom:26px; display:flex; gap:.45rem; }
+.vr-tools button { display:flex; align-items:center; gap:.3rem; padding:.52rem .72rem; border-radius:9px; background:white; box-shadow:0 2px 10px #173d3933; }
+.vr-warning { background:#fff1d1; color:#714409; padding:.42rem .65rem; border-radius:8px; }
+.vr-pos { font-variant-numeric:tabular-nums; }
+.vr-actions { margin-left:auto; }
+@media(max-width:600px) {
+  .vr-panel { padding:.85rem; gap:.6rem; }
+  .vr-map { height:clamp(220px,36dvh,330px); }
+  .vr-landmark { font-size:.77rem; padding:.33rem .5rem; }
+  .vr-tools button { font-size:.78rem; padding:.45rem .55rem; }
+  .vr-actions { width:100%; justify-content:flex-end; }
+  .vr-actions .btn { padding-inline:.85rem; }
+  .vr-actions .btn:last-child { flex:1; }
+  .vr-panel input { font-size:16px; }
+  .vr-panel h2 { font-size:1.05rem; }
+}

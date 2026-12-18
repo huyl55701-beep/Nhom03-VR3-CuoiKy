@@ -1,0 +1,29 @@
+Chromium 131.0.6778.0
+Available 118
+OK 25 supercars, 107 cars, 100 selected
+OK: QR MoMo Lê Công Huy, PNG và WebP khớp bản gốc. Đã kiểm tra hiển thị, mở ảnh và tải PNG. Không chuyển tiền.
+Đối soát thử với DEMO-1 trên SQLite tạm.
+Phiếu khách [390, 390]
+Hợp đồng [390, 390, [352, 352]]
+OK ký cảm ứng
+Hợp đồng [1440, 1440, [640, 640]]
+OK ký chuột
+PDF OK plus-contract.pdf
+Giao xe [1440, 1440, [640, 640]]
+Trả xe [360, 360, [322, 322]]
+ tổng đơn giá mỗi ngày trước giảm giá.
+Hẹn trả
+13/03/2027
+Trễ 2 ngày × 799.700.000 đ
+1.599.400.000 đ
+Hư hỏng
+350.000 đ
+Tổng sau phụ phí
+3.758.940.000 đ
+Còn phải trả
+3.111.183.000 đ
+Quay lại
+Lưu và trả xe
+Hồ sơ sau khi trả [390, 390, [352, 352]]
+PDF OK plus-report.pdf
+OK Hoàn thành hai bên, 100 ô tô, trễ 2 ngày + 350.000 đ hư hỏng

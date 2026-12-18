@@ -1,0 +1,101 @@
+Kịch bản hai xe và bản đồ, 18/12/2026
+tiles [200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200]
+OK A 16.064450, 108.210014
+OK B 16.071600, 108.209200
+Phiếu đặt xe
+2/100
+Kia Morning
+92A-301.12 · 500.000 đ/ngày
+Hyundai Grand i10
+43A-402.23 · 520.000 đ/ngày
+A
+Địa điểm nhận xe
+Bản đồ
+16.064450, 108.210014
+Bỏ ghim
+B
+Địa điểm trả xe
+Bản đồ
+16.071600, 108.209200
+Bỏ ghim
+Mã khuyến mãi
+Áp dụng
+TET2027 −15%
+GIAM10 −10%
+CHAOBAN5 −5%
+Kia Morning
+3 ngày × 500.000 đ
+1.500.000 đ
+Hyundai Grand i10
+3 ngày × 520.000 đ
+1.560.000 đ
+Tạm tính
+3.060.000 đ
+Giảm 10% (GIAM10)
+− 306.000 đ
+Tổng tiền
+2.754.000 đ
+Tiền cọc dự kiến (30%)
+826.200 đ
+Phương thức đặt cọc
+Tiền mặt tại quầy
+MoMo QR
+
+QR MoMo là mã nhận tiền thật của Lê Công Huy. Khi demo, không chuyển tiền. Nhân viên xác nhận cọc tại quầy.
+
+Xem tạm tính
+Xác nhận đặt xe
+OK: QR MoMo Lê Công Huy, PNG và WebP khớp bản gốc. Đã kiểm tra hiển thị, mở ảnh và tải PNG. Không chuyển tiền.
+Đối soát thử với DEMO-1 trên SQLite tạm.
+OK staff and customer
+OK Xác nhận đã nhận cọc
+OK Giao xe
+OK Xác nhận đã trả xe
+XLSX OK [('Tổng tiền', 2754000, None, None, None), ('Đã nhận cọc', 826200, None, None, None), ('Còn lại theo phiếu', 1927800, None, None, None)]
+VR
+Vehicle Rental
+VR3 · Đặt xe trực tuyến
+Tổng quan
+Xe
+Tình trạng xe
+Loại xe
+Khách hàng
+Nhân viên
+Phiếu đặt
+Khuyến mãi
+Nội dung website
+Cài đặt
+Hỗ trợ & khiếu nại
+Thông báo
+Tài khoản
+V
+Quản trị viên
+Quản trị viên
+Đăng xuất
+Tổng quan quản trị
+Tải lại
+VEHICLE RENTAL / QUẢN TRỊ
+Trung tâm điều hành
+
+1 phiếu đặt · Quản lý toàn bộ nghiệp vụ trên một hệ thống
+
+Chờ cọc
+0
+Chờ đối soát MoMo
+0
+Đã nhận cọc
+1
+Hội thoại hỗ trợ
+0
+Đội xe
+120
+Xe sẵn sàng
+118
+Xe bảo trì
+2
+Xe đang thuê
+0
+Phiếu chờ duyệt
+
+OK admin
+Browser 131.0.6778.0

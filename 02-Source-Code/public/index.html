@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3b33">
+  <title>VR3 | Vehicle Rental - Đặt xe trực tuyến</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/location.css">
+  <script defer src="/vendor/leaflet/leaflet.js"></script>
+  <script defer src="/location.js"></script>
+  <script defer src="/art.js"></script>
+  <script defer src="/photo-catalog.js"></script>
+  <script defer src="/records.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="/" aria-label="Vehicle Rental - trang chủ">
+        <span class="brand-mark">VR</span>
+        <span class="brand-text"><strong>Vehicle Rental</strong><small>VR3 · Đặt xe trực tuyến</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Điều hướng chính"></nav>
+      <div class="identity" id="identity"></div>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1"></main>
+
+  <footer class="footer">Nhóm 03 · Công nghệ phần mềm · Bản demo học phần</footer>
+
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <dialog id="modal" class="modal"></dialog>
+</body>
+</html>
