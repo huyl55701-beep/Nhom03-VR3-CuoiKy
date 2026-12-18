@@ -1,0 +1,1 @@
+Bundled for offline use. To rebuild in a separate directory copy bundle.js and both package JSON files, run npm ci then npx esbuild bundle.js --platform=node --bundle --minify --legal-comments=eof --outfile=renderer.cjs. Fonts from DejaVu Sans.
