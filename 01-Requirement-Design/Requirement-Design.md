@@ -19,8 +19,8 @@ Bảng 1.1. User Story và tiêu chí nghiệm thu của nghiệp vụ đặt xe
 | US09 | Nhân viên – danh sách | Lọc phiếu theo trạng thái, ngày nhận, mã phiếu. |
 | US10 | Nhân viên – duyệt/từ chối | Ghi người xử lý, lý do nếu có; chuyển đúng trạng thái. |
 | US11 | Nhân viên – giao/trả | Đã duyệt → Đang thuê → Hoàn thành. |
-| US22 | Khách – tự đăng ký | Tên đăng nhập và CCCD duy nhất, dữ liệu hợp lệ, chỉ tạo quyền khách hàng. |
 | US12 | Admin – khuyến mãi | CRUD; mã không trùng, 0–100%; mã đã dùng chỉ ngừng áp dụng. |
+| US22 | Khách – tự đăng ký | Tên đăng nhập và CCCD duy nhất, dữ liệu hợp lệ, chỉ tạo quyền khách hàng. |
 
 Các US01–US12 là phạm vi nghiệp vụ chính. Mọi thao tác tạo, hủy hoặc chuyển trạng thái phải kiểm tra quyền ở máy chủ, không chỉ ẩn nút trên giao diện.
 
